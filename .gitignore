@@ -1,0 +1,33 @@
+# Virtual Environments
+venv/
+venv*/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Models and Checkpoints
+models/
+*.zip
+
+# Logs and Data
+logs/
+*.log
+
+# Plots and Output
+plots/
+*.png
+*.jpg
+*.txt
+out*.txt
+output*.txt
+trace*.txt
+
+# Temporary scripts
+temp_*.py
+test_par.py
+aec_*.py
